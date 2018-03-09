@@ -1,0 +1,1 @@
+This section contains a complete guide on how to make the HW, SW and mechanical assembly of the LWK2.
