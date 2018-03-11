@@ -5,7 +5,7 @@ This _Wiki_ covers the _**LightWand Kosmonaut V2**_ lightpainting tool, an _Open
 ![](https://github.com/Bananut-Electronics/LightWand_Kosmonaut_V2/blob/master/01_Documentation/00_Summary/LWK2_Product_1.png?raw=true)
 
 # What is the LightWand Kosmonaut V2?
-The _**LightWand Kosmonaut V2(LWK2)**_ is an Arduino based device which can control LED Stripes in order to display images stored in an SD card. Additionally, it has a number of additional features to use it as a sensor data display device or a simple pattern generator for lightpainting photography.
+The _**LightWand Kosmonaut V2(LWK2)**_ is an Arduino based device which can control LED Stripes in order to display images stored in an SD card. Additionally, it has a number of extra features to use it as a sensor data display device or a simple pattern generator for lightpainting photography.
 
 # So, if this one is V2... where is V1?
 The _**LightWand Kosmonaut V1(LWK1)**_ was developped by Pablo dMM in 2015 (The same guy that developped this one) and the repository can be found here:
