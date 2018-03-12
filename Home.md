@@ -1,6 +1,6 @@
 Welcome to the LightWand_Kosmonaut_V2 wiki!
 
-This _Wiki_ covers the _**LightWand Kosmonaut V2**_ lightpainting tool, an _Open Source_, cheap, easy to made and modify machine tu help the user make awesome detailled photographs through the lightpainting technique.
+This _Wiki_ covers the _**LightWand Kosmonaut V2**_ lightpainting tool, an _Open Source_, cheap, easy to made and modify machine to help the user make awesome detailled photographs through the lightpainting technique.
 
 ![](https://github.com/Bananut-Electronics/LightWand_Kosmonaut_V2/blob/master/01_Documentation/00_Summary/LWK2_Product_1.png?raw=true)
 
